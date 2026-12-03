@@ -1,6 +1,7 @@
-![Yo, I’m Kao.](./arklogs-header.svg)
-
-Cybersecurity student at Khon Kaen University.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./arklogs-header.svg">
+  <img src="./arklogs-header.gif" alt="Yo, I’m Kao. Cybersecurity student at Khon Kaen University.">
+</picture>
 
 <table>
   <tr>
@@ -8,8 +9,6 @@ Cybersecurity student at Khon Kaen University.
     <td><a href="https://open.spotify.com/track/27rdGxbavYJeBphck5MZAF"><strong>Nothing Breaks Like a Heart</strong></a><br>Mark Ronson · Miley Cyrus<br><a href="https://open.spotify.com/track/27rdGxbavYJeBphck5MZAF">Listen on Spotify</a></td>
   </tr>
 </table>
-
-### Activity
 
 ![GitHub contributions for Kaokys](./activity-filmstrip.svg)
 
