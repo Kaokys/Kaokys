@@ -23,9 +23,9 @@
     <path d="m26 55 114-7 4 68-115 5z" fill="#231d33"/>
     <text x="39" y="103" fill="#fbf7ff" font-family="Georgia, serif" font-size="43" font-weight="700" transform="rotate(-3 80 90)">I’M</text>
   </g>
-  <g transform="translate(0 0) rotate(0 252 84)">
-    <path d="M143 52h235v74H143Z" fill="#8c7fc7"/>
-    <path d="M137 44h235v75H137Z" fill="#3928d2"/>
+  <g transform="translate(0 0) rotate(0 232 82)">
+    <path d="M143 52h190v74H143Z" fill="#8c7fc7"/>
+    <path d="M137 44h190v75H137Z" fill="#3928d2"/>
     <text x="156" y="105" fill="#fffaff" font-family="Georgia, serif" font-size="66" font-weight="700">KAO</text>
   </g>
   <path d="m24 140 381-8 2 27-383 9z" fill="#fffcf3"/>
