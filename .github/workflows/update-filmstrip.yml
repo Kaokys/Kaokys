@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/update-filmstrip.yml'
       - 'scripts/update_filmstrip.py'
+      - 'scripts/fonts/MonaSansVF.woff2'
 
 permissions:
   contents: write
