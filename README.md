@@ -6,7 +6,7 @@ Cybersecurity student at Khon Kaen University.
 
 ![GitHub contribution filmstrip for Kaokys](./activity-filmstrip.svg)
 
-[Public contribution snapshot · Dec 3, 2026](https://github.com/Kaokys#js-contribution-activity)
+[Public contributions on GitHub](https://github.com/Kaokys#js-contribution-activity)
 
 ### On the workbench
 
