@@ -72,7 +72,7 @@ def render_filmstrip(days: list[tuple[date, int]], total: str) -> str:
         for index in LEVELS
     ]
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-labelledby="title desc">
-<title id="title">Activity Filmstrip</title><desc id="desc">{total} GitHub contributions in the calendar ending {ending}.</desc>
+<title id="title">GitHub contributions</title><desc id="desc">{total} GitHub contributions in the calendar ending {ending}.</desc>
 <style>
   @font-face {{
     font-family: "Mona Sans VF";
@@ -82,39 +82,33 @@ def render_filmstrip(days: list[tuple[date, int]], total: str) -> str:
   :root {{
     color-scheme: light dark;
     font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-    --surface: #fff;
-    --strip: #f6f8fa;
+    --strip: #f7f7f7;
     --border: #d1d9e0;
     --foreground: #1f2328;
     --muted: #59636e;
-    --cell-outline: #1f23280d;
-    --level-0: #eff2f5;
-    --level-1: #aceebb;
-    --level-2: #4ac26b;
-    --level-3: #2da44e;
-    --level-4: #116329;
+    --level-0: #eaeaea;
+    --level-1: #c7c7c7;
+    --level-2: #a3a3a3;
+    --level-3: #747474;
+    --level-4: #444444;
   }}
   @media (prefers-color-scheme: dark) {{
     :root {{
-      --surface: #0d1117;
-      --strip: #151b23;
+      --strip: #181818;
       --border: #3d444d;
       --foreground: #f0f6fc;
       --muted: #9198a1;
-      --cell-outline: #0104090d;
-      --level-0: #151b23;
-      --level-1: #033a16;
-      --level-2: #196c2e;
-      --level-3: #2ea043;
-      --level-4: #56d364;
+      --level-0: #252525;
+      --level-1: #484848;
+      --level-2: #737373;
+      --level-3: #a3a3a3;
+      --level-4: #d0d0d0;
     }}
   }}
-  .surface {{ fill: var(--surface); stroke: var(--border); }}
   .strip {{ fill: var(--strip); }}
   .perforation {{ fill: var(--border); }}
   .heading {{ fill: var(--foreground); }}
   .labels {{ fill: var(--muted); }}
-  .cells rect {{ stroke: var(--cell-outline); }}
   .level-0 {{ fill: var(--level-0); }}
   .level-1 {{ fill: var(--level-1); }}
   .level-2 {{ fill: var(--level-2); }}
@@ -122,12 +116,10 @@ def render_filmstrip(days: list[tuple[date, int]], total: str) -> str:
   .level-4 {{ fill: var(--level-4); }}
 </style>
 <defs><pattern id="perforations" width="19" height="4" patternUnits="userSpaceOnUse"><rect x="5" width="8" height="4" rx="1" class="perforation"/></pattern></defs>
-<rect x=".5" y=".5" width="879" height="209" class="surface"/>
 <rect x="1" y="57" width="878" height="109" class="strip"/>
 <path d="M1 57h878v4H1zm0 105h878v4H1z" fill="url(#perforations)"/>
 <g class="heading">
-  <text x="23" y="31" font-size="19" font-weight="600">Activity Filmstrip</text>
-  <text x="857" y="31" text-anchor="end" font-size="16">{total} contributions</text>
+  <text x="23" y="31" font-size="16" font-weight="600">{total} contributions</text>
 </g>
 <g class="labels" font-size="13">
   {"".join(months)}
@@ -135,7 +127,7 @@ def render_filmstrip(days: list[tuple[date, int]], total: str) -> str:
   <text x="23" y="191">Public activity · {ending}</text>
   <text x="698" y="191">Less</text><text x="824" y="191">More</text>
 </g>
-<g class="cells">
+<g>
 {"".join(cells)}
 {"".join(legend)}
 </g>
