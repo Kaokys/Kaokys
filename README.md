@@ -3,12 +3,11 @@
   <img src="./arklogs-header.gif" alt="Yo, I’m Kao. Cybersecurity student at Khon Kaen University.">
 </picture>
 
-<table>
-  <tr>
-    <td><a href="https://open.spotify.com/track/27rdGxbavYJeBphck5MZAF"><img src="https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f85f932a8b7211903c51cb3f" alt="Nothing Breaks Like a Heart cover art" width="72" height="72"></a></td>
-    <td><a href="https://open.spotify.com/track/27rdGxbavYJeBphck5MZAF"><strong>Nothing Breaks Like a Heart</strong></a><br>Mark Ronson · Miley Cyrus<br><a href="https://open.spotify.com/track/27rdGxbavYJeBphck5MZAF">Listen on Spotify</a></td>
-  </tr>
-</table>
+### About me
+
+I study cybersecurity at Khon Kaen University in Thailand, and I’m especially interested in blue teaming. I’m also into art and web design, and I like tinkering with ESP32 boards.
+
+I built [Arklogs](https://arklogs-motion.vercel.app/about/) to keep track of what I make and what I learn along the way.
 
 ![GitHub contributions for Kaokys](./activity-filmstrip.svg)
 
