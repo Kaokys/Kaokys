@@ -2,6 +2,8 @@
 
 Cybersecurity student at Khon Kaen University.
 
+[![Nothing Breaks Like a Heart by Mark Ronson and Miley Cyrus — listen on Spotify](./featured-track.svg)](https://open.spotify.com/track/27rdGxbavYJeBphck5MZAF)
+
 ### Activity
 
 ![GitHub contributions for Kaokys](./activity-filmstrip.svg)
